@@ -1,0 +1,194 @@
+{
+  "$schema": "../schemas/enemies.json",
+  "version": "1.0.0",
+  "description": "Enemy definitions for Dungeon Crawler Carl",
+  "stat_explanation": {
+    "hp_min": "Minimum health points when spawned",
+    "hp_max": "Maximum health points when spawned",
+    "attack_min": "Minimum attack damage",
+    "attack_max": "Maximum attack damage", 
+    "defense": "Damage reduction value"
+  },
+  "enemies": [
+    {
+      "name": "Goblin",
+      "description": "Small, green-skinned humanoids that attack in groups",
+      "rarity": "common",
+      "difficulty": 1,
+      "stats": {
+        "hp_min": 50,
+        "hp_max": 80,
+        "attack_min": 7,
+        "attack_max": 14,
+        "defense": 2
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 1,
+        "unpredictable": 1
+      },
+      "traits": ["pack_hunter", "cowardly"],
+      "abilities": ["group_attack"]
+    },
+    {
+      "name": "Skeleton",
+      "description": "Reanimated bones held together by dark magic",
+      "rarity": "common",
+      "difficulty": 2,
+      "stats": {
+        "hp_min": 70,
+        "hp_max": 100,
+        "attack_min": 9,
+        "attack_max": 16,
+        "defense": 3
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 2,
+        "unpredictable": 1
+      },
+      "traits": ["undead", "bone_armor"],
+      "abilities": ["bone_throw"]
+    },
+    {
+      "name": "Orc",
+      "description": "Brutish warriors with crude weapons and fierce tempers",
+      "rarity": "common",
+      "difficulty": 3,
+      "stats": {
+        "hp_min": 90,
+        "hp_max": 120,
+        "attack_min": 12,
+        "attack_max": 20,
+        "defense": 4
+      },
+      "ai_behavior": {
+        "aggressive": 4,
+        "defensive": 1,
+        "unpredictable": 2
+      },
+      "traits": ["berserker", "thick_skin"],
+      "abilities": ["rage"]
+    },
+    {
+      "name": "Vampire",
+      "description": "Aristocratic undead that feeds on the blood of the living",
+      "rarity": "uncommon",
+      "difficulty": 5,
+      "stats": {
+        "hp_min": 100,
+        "hp_max": 140,
+        "attack_min": 12,
+        "attack_max": 22,
+        "defense": 5
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 2,
+        "unpredictable": 3
+      },
+      "traits": ["undead", "regeneration", "aristocrat"],
+      "abilities": ["lifesteal", "charm"]
+    },
+    {
+      "name": "Basilisk",
+      "description": "A serpentine creature whose gaze can turn enemies to stone",
+      "rarity": "rare",
+      "difficulty": 6,
+      "stats": {
+        "hp_min": 130,
+        "hp_max": 170,
+        "attack_min": 16,
+        "attack_max": 26,
+        "defense": 7
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 3,
+        "unpredictable": 2
+      },
+      "traits": ["reptilian", "magical_gaze"],
+      "abilities": ["freeze", "petrifying_stare"]
+    },
+    {
+      "name": "Dark Knight",
+      "description": "Fallen paladin clad in cursed armor, wielding unholy power",
+      "rarity": "rare",
+      "difficulty": 8,
+      "stats": {
+        "hp_min": 180,
+        "hp_max": 220,
+        "attack_min": 23,
+        "attack_max": 31,
+        "defense": 10
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 4,
+        "unpredictable": 1
+      },
+      "traits": ["armored", "cursed", "former_paladin"],
+      "abilities": ["double_strike", "dark_aura"]
+    },
+    {
+      "name": "Lich",
+      "description": "Ancient spellcaster who achieved immortality through dark magic",
+      "rarity": "epic",
+      "difficulty": 9,
+      "stats": {
+        "hp_min": 140,
+        "hp_max": 180,
+        "attack_min": 16,
+        "attack_max": 28,
+        "defense": 7
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 3,
+        "unpredictable": 4
+      },
+      "traits": ["undead", "spellcaster", "ancient"],
+      "abilities": ["lifesteal", "death_ray", "necromantic_ward"]
+    },
+    {
+      "name": "Hydra",
+      "description": "Multi-headed serpent that regenerates when wounded",
+      "rarity": "epic",
+      "difficulty": 10,
+      "stats": {
+        "hp_min": 190,
+        "hp_max": 230,
+        "attack_min": 24,
+        "attack_max": 34,
+        "defense": 11
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 2,
+        "unpredictable": 2
+      },
+      "traits": ["multi_headed", "regeneration", "venomous"],
+      "abilities": ["poison", "multi_attack", "head_regrowth"]
+    },
+    {
+      "name": "Astral Dragon",
+      "description": "A majestic dragon from the astral plane, crackling with otherworldly energy",
+      "rarity": "legendary",
+      "difficulty": 15,
+      "stats": {
+        "hp_min": 230,
+        "hp_max": 270,
+        "attack_min": 32,
+        "attack_max": 42,
+        "defense": 15
+      },
+      "ai_behavior": {
+        "aggressive": 4,
+        "defensive": 2,
+        "unpredictable": 3
+      },
+      "traits": ["dragon", "flying", "magical_resistance", "astral"],
+      "abilities": ["breath_weapon", "arcane_strike", "dimension_shift"]
+    }
+  ]
+}

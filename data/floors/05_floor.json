@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/floor.json",
+  "id": "05",
+  "name": "Floor",
+  "map": [],
+  "rule_mods": {},
+  "objective": {
+    "type": "none"
+  },
+  "boss_room": [48, 28],
+  "spawns": [],
+  "ui": {},
+  "hooks": []
+}

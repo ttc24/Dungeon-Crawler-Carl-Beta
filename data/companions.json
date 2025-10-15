@@ -1,0 +1,133 @@
+{
+  "$schema": "../schemas/companions.json",
+  "version": "1.0.0",
+  "description": "Companion definitions for Dungeon Crawler Carl",
+  "companions": [
+    {
+      "name": "Battle Priest",
+      "description": "A holy warrior who provides healing and divine protection",
+      "rarity": "uncommon",
+      "cost": 150,
+      "stats": {
+        "hp": 40,
+        "attack": 8,
+        "defense": 6
+      },
+      "abilities": {
+        "primary": {
+          "name": "Divine Healing",
+          "effect": "heal",
+          "heal_amount": 5,
+          "cooldown": 3,
+          "description": "Channels divine energy to heal wounds"
+        },
+        "passive": {
+          "name": "Holy Aura",
+          "effect": "undead_resistance",
+          "bonus": 0.2,
+          "description": "Provides resistance against undead attacks"
+        }
+      },
+      "ai_behavior": {
+        "aggressive": 1,
+        "defensive": 3,
+        "supportive": 4
+      }
+    },
+    {
+      "name": "Hired Blade",
+      "description": "A mercenary swordsman skilled in combat techniques",
+      "rarity": "common",
+      "cost": 100,
+      "stats": {
+        "hp": 35,
+        "attack": 12,
+        "defense": 4
+      },
+      "abilities": {
+        "primary": {
+          "name": "Power Attack",
+          "effect": "attack_boost",
+          "attack_power": 5,
+          "cooldown": 4,
+          "description": "Delivers a devastating strike with bonus damage"
+        },
+        "passive": {
+          "name": "Combat Training",
+          "effect": "accuracy_bonus",
+          "bonus": 0.15,
+          "description": "Professional training increases hit chance"
+        }
+      },
+      "ai_behavior": {
+        "aggressive": 4,
+        "defensive": 2,
+        "supportive": 1
+      }
+    },
+    {
+      "name": "Arcane Familiar",
+      "description": "A magical creature that assists with spells and enchantments",
+      "rarity": "rare",
+      "cost": 200,
+      "stats": {
+        "hp": 25,
+        "attack": 6,
+        "defense": 3
+      },
+      "abilities": {
+        "primary": {
+          "name": "Mana Shield",
+          "effect": "damage_reduction",
+          "reduction": 0.3,
+          "duration": 5,
+          "cooldown": 6,
+          "description": "Creates a magical barrier that absorbs damage"
+        },
+        "passive": {
+          "name": "Arcane Sight",
+          "effect": "trap_detection",
+          "bonus": 0.4,
+          "description": "Magical senses can detect hidden dangers"
+        }
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 4,
+        "supportive": 3
+      }
+    },
+    {
+      "name": "Scout Ranger",
+      "description": "An experienced tracker with keen senses and ranged combat skills",
+      "rarity": "uncommon",
+      "cost": 175,
+      "stats": {
+        "hp": 30,
+        "attack": 10,
+        "defense": 5
+      },
+      "abilities": {
+        "primary": {
+          "name": "Precise Shot",
+          "effect": "ranged_attack",
+          "damage": 15,
+          "accuracy": 0.9,
+          "cooldown": 3,
+          "description": "A carefully aimed shot that rarely misses"
+        },
+        "passive": {
+          "name": "Pathfinding",
+          "effect": "movement_bonus",
+          "bonus": 0.2,
+          "description": "Knows the best routes through dangerous terrain"
+        }
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 3,
+        "supportive": 2
+      }
+    }
+  ]
+}

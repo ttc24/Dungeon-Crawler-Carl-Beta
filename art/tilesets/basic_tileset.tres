@@ -1,0 +1,26 @@
+[gd_resource type="TileSet" load_steps=5 format=3]
+
+[sub_resource type="Image" id="1"]
+data = {
+"data": PackedByteArray(255, 255, 255, 255),
+"format": "RGBA8",
+"height": 1,
+"mipmaps": false,
+"width": 1
+}
+
+[sub_resource type="ImageTexture" id="2"]
+image = SubResource("1")
+
+[sub_resource type="ConvexPolygonShape2D" id="3"]
+points = PackedVector2Array(0, 0, 16, 0, 16, 16, 0, 16)
+
+[sub_resource type="TileSetAtlasSource" id="4"]
+texture = SubResource("2")
+0/texture_region = Rect2i(0, 0, 1, 1)
+1/texture_region = Rect2i(0, 0, 1, 1)
+1/shapes/0/shape = SubResource("3")
+
+[resource]
+tile_size = Vector2i(16, 16)
+sources/0 = SubResource("4")

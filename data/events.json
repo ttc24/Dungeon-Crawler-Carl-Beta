@@ -1,0 +1,114 @@
+{
+  "$schema": "../schemas/events.json",
+  "version": "1.0.0",
+  "description": "Event definitions and probabilities for Dungeon Crawler Carl",
+  "events": {
+    "fountain": {
+      "name": "Ancient Fountain",
+      "description": "A mystical fountain with unknown properties",
+      "uses": 2,
+      "outcomes": {
+        "blessing": {
+          "chance": 0.3,
+          "description": "The water glows with benevolent energy",
+          "effects": ["heal_full", "temporary_stat_boost"]
+        },
+        "curse": {
+          "chance": 0.1,
+          "description": "The water turns dark and ominous",
+          "effects": ["poison", "stat_reduction"]
+        },
+        "neutral": {
+          "chance": 0.6,
+          "description": "The water seems ordinary",
+          "effects": ["heal_moderate"]
+        }
+      }
+    },
+    "shrine": {
+      "name": "Sacred Shrine",
+      "description": "A holy shrine where prayers may be answered",
+      "uses": 1,
+      "outcomes": {
+        "divine_boon": {
+          "chance": 0.6,
+          "description": "Your prayer has been heard",
+          "effects": ["blessing", "temporary_immunity"]
+        },
+        "silence": {
+          "chance": 0.4,
+          "description": "The gods remain silent",
+          "effects": []
+        }
+      }
+    },
+    "trap": {
+      "name": "Mechanical Trap",
+      "description": "A dangerous contraption waiting for the unwary",
+      "detection": {
+        "base_chance": 0.3,
+        "skill_modifier": 0.2,
+        "description": "Roll to detect the trap before triggering it"
+      },
+      "disarmament": {
+        "cost": 15,
+        "success_chance": 0.7,
+        "description": "Attempt to safely disable the trap"
+      },
+      "trigger_effects": {
+        "damage": {
+          "min": 10,
+          "max": 20,
+          "type": "piercing"
+        },
+        "status_effects": {
+          "bleed": {
+            "chance": 0.3,
+            "duration": 3
+          }
+        }
+      }
+    },
+    "treasure_chest": {
+      "name": "Treasure Chest",
+      "description": "A mysterious chest that may contain valuable items",
+      "outcomes": {
+        "treasure": {
+          "chance": 0.7,
+          "description": "The chest contains valuable items",
+          "loot_table": "standard_treasure"
+        },
+        "trap": {
+          "chance": 0.2,
+          "description": "The chest was trapped!",
+          "effects": ["damage", "possible_curse"]
+        },
+        "empty": {
+          "chance": 0.1,
+          "description": "The chest is disappointingly empty",
+          "effects": []
+        }
+      }
+    },
+    "merchant_encounter": {
+      "name": "Wandering Merchant",
+      "description": "A mysterious trader offering their wares",
+      "inventory_quality": "random",
+      "price_modifier": 1.0,
+      "special_offers": {
+        "chance": 0.3,
+        "description": "The merchant has something special today"
+      }
+    },
+    "rest_area": {
+      "name": "Safe Rest Area",
+      "description": "A sanctuary where you can recover safely",
+      "healing": {
+        "min": 15,
+        "max": 25,
+        "description": "Rest here to recover health"
+      },
+      "effects": ["remove_fatigue", "cure_minor_ailments"]
+    }
+  }
+}

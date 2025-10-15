@@ -1,0 +1,357 @@
+{
+  "$schema": "../schemas/floors.json",
+  "version": "1.0.0",
+  "description": "Floor definitions and configurations for Dungeon Crawler Carl",
+  "floors": {
+    "1": {
+      "name": "The Descent Begins",
+      "description": "A cramped dungeon filled with the desperate and the weak",
+      "theme": "tutorial",
+      "size": {
+        "width": 8,
+        "height": 8
+      },
+      "difficulty": "tutorial",
+      "enemies": {
+        "common": ["Goblin", "Skeleton", "Bandit"],
+        "uncommon": [],
+        "rare": []
+      },
+      "bosses": ["Rat King"],
+      "special_rooms": {
+        "trap": 2,
+        "treasure": 2, 
+        "enchantment": 1,
+        "sanctuary": 1,
+        "blacksmith": 1,
+        "merchant": 0
+      },
+      "modifiers": {
+        "fountain_rate": 1.0,
+        "cache_rate": 1.0,
+        "loot_multiplier": 1.0,
+        "xp_multiplier": 1.0
+      },
+      "environment": {
+        "hazards": [],
+        "special_rules": ["tutorial_mode"],
+        "ambient": "dungeon_depths"
+      }
+    },
+    "2": {
+      "name": "The Proving Grounds", 
+      "description": "Where survivors learn the true meaning of the crawl",
+      "theme": "basic_combat",
+      "size": {
+        "width": 9,
+        "height": 9
+      },
+      "difficulty": "easy",
+      "enemies": {
+        "common": ["Orc", "Cultist", "Ghoul"],
+        "uncommon": ["Bandit"],
+        "rare": []
+      },
+      "bosses": ["Inferno Golem"],
+      "special_rooms": {
+        "trap": 3,
+        "treasure": 3,
+        "enchantment": 1,
+        "sanctuary": 1,
+        "blacksmith": 1,
+        "merchant": 1
+      },
+      "modifiers": {
+        "fountain_rate": 0.8,
+        "cache_rate": 0.9,
+        "loot_multiplier": 1.1,
+        "xp_multiplier": 1.0
+      },
+      "environment": {
+        "hazards": ["fire_traps"],
+        "special_rules": [],
+        "ambient": "molten_halls"
+      }
+    },
+    "3": {
+      "name": "Realm of Shadows",
+      "description": "Where light fears to tread and nightmares walk freely",
+      "theme": "dark_magic",
+      "size": {
+        "width": 10,
+        "height": 10
+      },
+      "difficulty": "moderate",
+      "enemies": {
+        "common": ["Vampire", "Warlock"],
+        "uncommon": ["Wraith", "Werewolf"],
+        "rare": []
+      },
+      "bosses": ["Shadow Reaver"],
+      "special_rooms": {
+        "trap": 3,
+        "treasure": 4,
+        "enchantment": 2,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 1
+      },
+      "modifiers": {
+        "fountain_rate": 0.7,
+        "cache_rate": 0.8,
+        "loot_multiplier": 1.2,
+        "xp_multiplier": 1.1
+      },
+      "environment": {
+        "hazards": ["shadow_traps", "cursed_ground"],
+        "special_rules": ["reduced_visibility"],
+        "ambient": "shadow_realm"
+      }
+    },
+    "4": {
+      "name": "The Petrified Garden",
+      "description": "A maze of stone creatures and ancient curses",
+      "theme": "petrification",
+      "size": {
+        "width": 11,
+        "height": 11
+      },
+      "difficulty": "moderate",
+      "enemies": {
+        "common": ["Basilisk", "Gargoyle"],
+        "uncommon": ["Troll", "Lich"],
+        "rare": []
+      },
+      "bosses": ["Void Serpent"],
+      "special_rooms": {
+        "trap": 4,
+        "treasure": 4,
+        "enchantment": 2,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 1
+      },
+      "modifiers": {
+        "fountain_rate": 0.6,
+        "cache_rate": 0.7,
+        "loot_multiplier": 1.3,
+        "xp_multiplier": 1.2
+      },
+      "environment": {
+        "hazards": ["petrification_gas", "stone_spikes"],
+        "special_rules": ["stone_curse_chance"],
+        "ambient": "petrified_forest"
+      }
+    },
+    "5": {
+      "name": "The Necropolis",
+      "description": "A city of the dead where ancient kings still rule",
+      "theme": "undead",
+      "size": {
+        "width": 12,
+        "height": 12
+      },
+      "difficulty": "hard",
+      "enemies": {
+        "common": ["Phoenix", "Hydra"],
+        "uncommon": ["Revenant", "Beholder"],
+        "rare": []
+      },
+      "bosses": ["Grave Monarch"],
+      "special_rooms": {
+        "trap": 4,
+        "treasure": 5,
+        "enchantment": 2,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 2
+      },
+      "modifiers": {
+        "fountain_rate": 0.5,
+        "cache_rate": 0.6,
+        "loot_multiplier": 1.4,
+        "xp_multiplier": 1.3
+      },
+      "environment": {
+        "hazards": ["necromantic_energy", "bone_shards"],
+        "special_rules": ["undead_resurrection"],
+        "ambient": "ancient_tombs"
+      }
+    },
+    "6": {
+      "name": "The Frozen Wastes",
+      "description": "An endless winter where warmth goes to die",
+      "theme": "ice",
+      "size": {
+        "width": 13,
+        "height": 13
+      },
+      "difficulty": "hard",
+      "enemies": {
+        "common": ["Minotaur", "Demon"],
+        "uncommon": ["Harpy", "Shade"],
+        "rare": []
+      },
+      "bosses": ["Frost Warden"],
+      "special_rooms": {
+        "trap": 5,
+        "treasure": 5,
+        "enchantment": 2,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 2
+      },
+      "modifiers": {
+        "fountain_rate": 0.4,
+        "cache_rate": 0.5,
+        "loot_multiplier": 1.5,
+        "xp_multiplier": 1.4
+      },
+      "environment": {
+        "hazards": ["ice_storms", "frozen_ground"],
+        "special_rules": ["hypothermia_risk", "slippery_surfaces"],
+        "ambient": "arctic_winds"
+      }
+    },
+    "7": {
+      "name": "The Burning Sanctum",
+      "description": "Where fire elementals dance and flesh melts away",
+      "theme": "fire",
+      "size": {
+        "width": 14,
+        "height": 14
+      },
+      "difficulty": "very_hard",
+      "enemies": {
+        "common": ["Giant Spider", "Slime King"],
+        "uncommon": ["Zombie", "Gargoyle"],
+        "rare": []
+      },
+      "bosses": ["Ember Lord"],
+      "special_rooms": {
+        "trap": 5,
+        "treasure": 6,
+        "enchantment": 2,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 2
+      },
+      "modifiers": {
+        "fountain_rate": 0.3,
+        "cache_rate": 0.4,
+        "loot_multiplier": 1.6,
+        "xp_multiplier": 1.5
+      },
+      "environment": {
+        "hazards": ["lava_pools", "fire_storms"],
+        "special_rules": ["heat_damage", "molten_floor_sections"],
+        "ambient": "roaring_flames"
+      }
+    },
+    "8": {
+      "name": "The Glacial Prison",
+      "description": "A fortress of ice where demons plot in frozen silence",
+      "theme": "ice_demon",
+      "size": {
+        "width": 15,
+        "height": 15
+      },
+      "difficulty": "very_hard",
+      "enemies": {
+        "common": ["Dark Knight", "Cyclops"],
+        "uncommon": ["Basilisk", "Werewolf"],
+        "rare": []
+      },
+      "bosses": ["Glacier Fiend"],
+      "special_rooms": {
+        "trap": 5,
+        "treasure": 6,
+        "enchantment": 3,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 2
+      },
+      "modifiers": {
+        "fountain_rate": 0.2,
+        "cache_rate": 0.3,
+        "loot_multiplier": 1.7,
+        "xp_multiplier": 1.6
+      },
+      "environment": {
+        "hazards": ["demonic_ice", "soul_freeze_zones"],
+        "special_rules": ["demonic_corruption", "ice_prison_mechanics"],
+        "ambient": "demonic_whispers"
+      }
+    },
+    "9": {
+      "name": "The Storm's Eye",
+      "description": "Where lightning rules and thunder shakes the very foundations",
+      "theme": "storm",
+      "size": {
+        "width": 15,
+        "height": 15
+      },
+      "difficulty": "extreme",
+      "enemies": {
+        "common": ["Hydra", "Beholder"],
+        "uncommon": ["Revenant", "Warlock"],
+        "rare": []
+      },
+      "bosses": ["Storm Reaper"],
+      "special_rooms": {
+        "trap": 6,
+        "treasure": 6,
+        "enchantment": 3,
+        "sanctuary": 2,
+        "blacksmith": 1,
+        "merchant": 3
+      },
+      "modifiers": {
+        "fountain_rate": 0.1,
+        "cache_rate": 0.2,
+        "loot_multiplier": 1.8,
+        "xp_multiplier": 1.7
+      },
+      "environment": {
+        "hazards": ["lightning_strikes", "electrical_storms"],
+        "special_rules": ["random_lightning", "storm_mechanics"],
+        "ambient": "thunderstorm"
+      }
+    },
+    "10": {
+      "name": "The Shattered Realm",
+      "description": "Reality itself bends and breaks in this chaotic dimension",
+      "theme": "chaos",
+      "size": {
+        "width": 16,
+        "height": 16
+      },
+      "difficulty": "extreme",
+      "enemies": {
+        "common": ["Astral Dragon"],
+        "uncommon": ["Void Touched", "Reality Warper"],
+        "rare": ["Chaos Lord"]
+      },
+      "bosses": ["Void Emperor"],
+      "special_rooms": {
+        "trap": 7,
+        "treasure": 7,
+        "enchantment": 4,
+        "sanctuary": 1,
+        "blacksmith": 1,
+        "merchant": 3
+      },
+      "modifiers": {
+        "fountain_rate": 0.0,
+        "cache_rate": 0.1,
+        "loot_multiplier": 2.0,
+        "xp_multiplier": 2.0
+      },
+      "environment": {
+        "hazards": ["reality_tears", "dimensional_instability"],
+        "special_rules": ["chaos_effects", "reality_distortion"],
+        "ambient": "dimensional_chaos"
+      }
+    }
+  }
+}

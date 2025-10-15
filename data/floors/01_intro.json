@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schemas/floor.json",
+  "id": "01",
+  "name": "Intro",
+  "map": [],
+  "rule_mods": {
+    "water": {
+      "type": "environmental",
+      "enabled": true,
+      "speed_penalty": 0.5,
+      "breath_turns": 3,
+      "damage_per_turn": 1
+    },
+    "moving_walls": {
+      "type": "mechanical",
+      "enabled": true,
+      "movement_interval": 5,
+      "warning_turns": 1
+    },
+    "merchant_hub": {
+      "type": "special_room",
+      "enabled": true,
+      "discount_rate": 0.1,
+      "special_items": ["health_potion", "basic_sword"]
+    },
+    "mirror_shadows": {
+      "type": "visual_effect",
+      "enabled": true,
+      "confusion_chance": 0.2,
+      "duration": 3
+    },
+    "noise_meter": {
+      "type": "stealth_system",
+      "enabled": true,
+      "threshold": 5,
+      "penalty_per_level": 0.1
+    },
+    "faction_choice": {
+      "type": "progression",
+      "enabled": true,
+      "options": ["Guild", "Order", "League"],
+      "rewards": {
+        "Guild": {"hp_bonus": 5, "attack_bonus": 1},
+        "Order": {"defense_bonus": 2, "magic_resistance": 0.1},
+        "League": {"speed_bonus": 0.2, "stealth_bonus": 1}
+      }
+    }
+  },
+  "objective": {
+    "type": "boss",
+    "target": "Rat King",
+    "quantity": 1,
+    "time_limit": -1
+  },
+  "boss_room": [13, 13],
+  "spawns": [],
+  "ui": {},
+  "hooks": [
+    "dungeoncrawler.hooks.rat_king",
+    "dungeoncrawler.hooks.water",
+    "dungeoncrawler.hooks.moving_walls",
+    "dungeoncrawler.hooks.merchant_hub",
+    "dungeoncrawler.hooks.mirror_shadows",
+    "dungeoncrawler.hooks.noise_meter",
+    "dungeoncrawler.hooks.faction_choice"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "hp": 20,
+  "max_hp": 20,
+  "attack": 5,
+  "defense": 2,
+  "level": 1,
+  "xp": 0,
+  "inventory": [],
+  "equipped": {},
+  "gold": 25,
+  "status_effects": {},
+  "merchant_gold_spent": 0,
+  "merchant_gold_earned": 0
+}

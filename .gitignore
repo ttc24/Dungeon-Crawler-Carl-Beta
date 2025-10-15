@@ -1,0 +1,5 @@
+# Ignore Godot's import cache
+.godot/
+
+# Keep per-asset import settings
+!*.import

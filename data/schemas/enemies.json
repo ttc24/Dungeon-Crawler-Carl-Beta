@@ -1,0 +1,119 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://dungeoncrawlercarl.example/enemies.json",
+  "title": "Enemies Schema",
+  "description": "Schema for enemy definitions in Dungeon Crawler Carl",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "JSON Schema reference"
+    },
+    "version": {
+      "type": "string",
+      "description": "Data format version"
+    },
+    "description": {
+      "type": "string",
+      "description": "Human-readable description of this file"
+    },
+    "stat_explanation": {
+      "type": "object",
+      "description": "Explanation of what each stat field means"
+    },
+    "enemies": {
+      "type": "array",
+      "description": "Array of enemy definitions",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Enemy display name"
+          },
+          "description": {
+            "type": "string",
+            "description": "Flavor text describing the enemy"
+          },
+          "rarity": {
+            "type": "string",
+            "enum": ["common", "uncommon", "rare", "epic", "legendary"],
+            "description": "How common this enemy is"
+          },
+          "difficulty": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "Relative difficulty rating"
+          },
+          "stats": {
+            "type": "object",
+            "properties": {
+              "hp_min": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Minimum health points"
+              },
+              "hp_max": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Maximum health points"
+              },
+              "attack_min": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Minimum attack damage"
+              },
+              "attack_max": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Maximum attack damage"
+              },
+              "defense": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Damage reduction"
+              }
+            },
+            "required": ["hp_min", "hp_max", "attack_min", "attack_max", "defense"]
+          },
+          "ai_behavior": {
+            "type": "object",
+            "properties": {
+              "aggressive": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5
+              },
+              "defensive": {
+                "type": "integer", 
+                "minimum": 0,
+                "maximum": 5
+              },
+              "unpredictable": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 5
+              }
+            }
+          },
+          "traits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Special traits and properties"
+          },
+          "abilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Special abilities the enemy can use"
+          }
+        },
+        "required": ["name", "stats"]
+      }
+    }
+  },
+  "required": ["enemies"]
+}

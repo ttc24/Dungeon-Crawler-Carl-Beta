@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/config.json",
+  "version": "1.0.0",
+  "description": "Core game configuration settings for Dungeon Crawler Carl",
+  
+  "files": {
+    "save_file": "savegame.json",
+    "score_file": "scores.json"
+  },
+  
+  "game_settings": {
+    "max_floors": 18,
+    "screen_width": 15,
+    "screen_height": 15,
+    "enable_debug": false
+  },
+  
+  "ui_settings": {
+    "verbose_combat": true,
+    "slow_messages": false,
+    "key_repeat_delay": 0.3,
+    "colorblind_mode": false
+  },
+  
+  "gameplay_balance": {
+    "enemy_hp_mult": 1.2,
+    "enemy_dmg_mult": 1.1,
+    "loot_mult": 1.3,
+    "critical_hit_chance": 0.12,
+    "critical_hit_multiplier": 1.6
+  },
+  
+  "progression": {
+    "retire_floor": 12,
+    "retire_bonus_per_floor": 0.10,
+    "death_penalty": 0.20,
+    "no_death_bonus": 0.15,
+    "level_up_hp_base": 5,
+    "level_up_hp_variance": 3,
+    "level_up_attack_base": 1,
+    "level_up_attack_variance": 2,
+    "level_up_defense_base": 1,
+    "level_up_defense_variance": 1
+  },
+  
+  "dungeon_mechanics": {
+    "trap_chance": 0.12,
+    "base_encounter_chance": 0.25,
+    "boss_floor_encounter_bonus": 0.15,
+    "treasure_room_loot_chance": 0.8,
+    "merchant_spawn_chance_base": 0.15
+  },
+  
+  "healing_and_recovery": {
+    "rest_room_heal_min": 3,
+    "rest_room_heal_max": 8,
+    "wounds_soft_cap_last_n_floors": 4,
+    "wounds_soft_cap_ratio": 0.25,
+    "wounds_decay_per_floor": 0.08
+  },
+  
+  "status_effects": {
+    "status_effect_base_duration": 3,
+    "poison_damage_per_turn": 3,
+    "burn_damage_per_turn": 2,
+    "freeze_duration": 2
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Slime",
+  "hp": 10,
+  "attack": 3,
+  "defense": 0,
+  "xp": 5,
+  "loot": ["slime jelly"]
+}

@@ -1,0 +1,282 @@
+{
+  "$schema": "../schemas/bosses.json",
+  "version": "1.0.0",
+  "description": "Boss enemy definitions for Dungeon Crawler Carl",
+  "stat_explanation": {
+    "hp": "Boss health points",
+    "attack": "Boss attack power",
+    "defense": "Boss damage reduction",
+    "gold_reward": "Gold awarded for defeating this boss"
+  },
+  "bosses": [
+    {
+      "name": "Rat King",
+      "description": "A grotesque amalgamation of rats bound together by dark magic",
+      "floor": 1,
+      "difficulty": "tutorial",
+      "stats": {
+        "hp": 150,
+        "attack": 20,
+        "defense": 8,
+        "gold_reward": 50
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 1,
+        "unpredictable": 2
+      },
+      "traits": ["swarm_lord", "diseased"],
+      "abilities": ["poison", "rat_swarm"],
+      "loot": [
+        {
+          "name": "Royal Rat Spear",
+          "type": "weapon",
+          "description": "A spear fashioned from gnawed bones and rat teeth",
+          "min_damage": 10,
+          "max_damage": 14,
+          "rarity": "uncommon",
+          "special_effect": "chance_to_poison"
+        }
+      ]
+    },
+    {
+      "name": "Inferno Golem",
+      "description": "A massive construct of molten rock and eternal flame",
+      "floor": 2,
+      "difficulty": "easy",
+      "stats": {
+        "hp": 270,
+        "attack": 35,
+        "defense": 14,
+        "gold_reward": 140
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 2,
+        "unpredictable": 1
+      },
+      "traits": ["fire_immunity", "molten_core", "construct"],
+      "abilities": ["burn", "lava_eruption"],
+      "loot": [
+        {
+          "name": "Molten Blade",
+          "type": "weapon",
+          "description": "A red-hot sword that scorches foes on contact",
+          "min_damage": 26,
+          "max_damage": 34,
+          "rarity": "rare",
+          "special_effect": "fire_damage"
+        }
+      ]
+    },
+    {
+      "name": "Shadow Reaver",
+      "description": "An assassin lord who commands the power of darkness itself",
+      "floor": 3,
+      "difficulty": "moderate",
+      "stats": {
+        "hp": 280,
+        "attack": 33,
+        "defense": 15,
+        "gold_reward": 150
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 1,
+        "unpredictable": 2
+      },
+      "traits": ["shadow_walker", "assassin", "void_touched"],
+      "abilities": ["poison", "shadow_strike", "vanish"],
+      "loot": [
+        {
+          "name": "Nightfang",
+          "type": "weapon", 
+          "description": "A dagger that thrives in shadows and feeds on fear",
+          "min_damage": 22,
+          "max_damage": 30,
+          "rarity": "rare",
+          "special_effect": "shadow_damage"
+        }
+      ]
+    },
+    {
+      "name": "Void Serpent",
+      "description": "A colossal snake that devours light and hope",
+      "floor": 4,
+      "difficulty": "moderate",
+      "stats": {
+        "hp": 320,
+        "attack": 40,
+        "defense": 18,
+        "gold_reward": 180
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 3,
+        "unpredictable": 3
+      },
+      "traits": ["void_touched", "massive", "hypnotic_gaze"],
+      "abilities": ["constrict", "void_breath", "hypnotize"],
+      "loot": [
+        {
+          "name": "Void Scale Mail",
+          "type": "armor",
+          "description": "Armor crafted from scales that absorb light itself",
+          "defense": 12,
+          "rarity": "epic",
+          "special_effect": "void_resistance"
+        }
+      ]
+    },
+    {
+      "name": "Grave Monarch",
+      "description": "An ancient king who refuses to stay buried",
+      "floor": 5,
+      "difficulty": "hard",
+      "stats": {
+        "hp": 275,
+        "attack": 32,
+        "defense": 15,
+        "gold_reward": 138
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 3,
+        "unpredictable": 1
+      },
+      "traits": ["undead", "royal", "necromancer"],
+      "abilities": ["lifesteal", "raise_dead", "royal_command"],
+      "loot": [
+        {
+          "name": "Cryptblade",
+          "type": "weapon",
+          "description": "A blade infused with necrotic energy from ancient tombs",
+          "min_damage": 26,
+          "max_damage": 34,
+          "rarity": "epic",
+          "special_effect": "life_drain"
+        }
+      ]
+    },
+    {
+      "name": "Frost Warden",
+      "description": "A guardian of the frozen wastes, master of ice and snow",
+      "floor": 6,
+      "difficulty": "hard",
+      "stats": {
+        "hp": 260,
+        "attack": 28,
+        "defense": 13,
+        "gold_reward": 130
+      },
+      "ai_behavior": {
+        "aggressive": 1,
+        "defensive": 3,
+        "unpredictable": 1
+      },
+      "traits": ["ice_immunity", "frost_aura", "elemental"],
+      "abilities": ["freeze", "ice_storm", "frost_armor"],
+      "loot": [
+        {
+          "name": "Glacier Edge",
+          "type": "weapon",
+          "description": "A crystalline blade that never melts, forever sharp",
+          "min_damage": 23,
+          "max_damage": 31,
+          "rarity": "rare",
+          "special_effect": "frost_damage"
+        }
+      ]
+    },
+    {
+      "name": "Ember Lord",
+      "description": "A fire elemental prince who commands living flame",
+      "floor": 7,
+      "difficulty": "hard",
+      "stats": {
+        "hp": 295,
+        "attack": 37,
+        "defense": 16,
+        "gold_reward": 158
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 1,
+        "unpredictable": 2
+      },
+      "traits": ["fire_immunity", "regeneration", "elemental_lord"],
+      "abilities": ["burn", "flame_burst", "phoenix_resurrection"],
+      "loot": [
+        {
+          "name": "Flame Lash",
+          "type": "weapon",
+          "description": "A whip of pure living fire that burns with inner light",
+          "min_damage": 25,
+          "max_damage": 33,
+          "rarity": "epic",
+          "special_effect": "flame_strike"
+        }
+      ]
+    },
+    {
+      "name": "Glacier Fiend",
+      "description": "A demonic entity born from the marriage of ice and evil",
+      "floor": 8,
+      "difficulty": "very_hard",
+      "stats": {
+        "hp": 265,
+        "attack": 29,
+        "defense": 14,
+        "gold_reward": 133
+      },
+      "ai_behavior": {
+        "aggressive": 2,
+        "defensive": 2,
+        "unpredictable": 1
+      },
+      "traits": ["demonic", "ice_mastery", "regeneration"],
+      "abilities": ["freeze", "ice_spears", "blizzard"],
+      "loot": [
+        {
+          "name": "Frozen Talon",
+          "type": "weapon",
+          "description": "An ice-forged claw that freezes the soul",
+          "min_damage": 24,
+          "max_damage": 32,
+          "rarity": "epic",
+          "special_effect": "soul_freeze"
+        }
+      ]
+    },
+    {
+      "name": "Storm Reaper",
+      "description": "Death incarnate riding the winds of the tempest",
+      "floor": 9,
+      "difficulty": "very_hard", 
+      "stats": {
+        "hp": 285,
+        "attack": 34,
+        "defense": 15,
+        "gold_reward": 145
+      },
+      "ai_behavior": {
+        "aggressive": 3,
+        "defensive": 1,
+        "unpredictable": 2
+      },
+      "traits": ["storm_rider", "death_incarnate", "flying"],
+      "abilities": ["lightning_strike", "tornado", "death_scream"],
+      "loot": [
+        {
+          "name": "Stormcaller",
+          "type": "weapon",
+          "description": "A staff that commands the fury of the tempest",
+          "min_damage": 28,
+          "max_damage": 36,
+          "rarity": "legendary",
+          "special_effect": "storm_magic"
+        }
+      ]
+    }
+  ]
+}
